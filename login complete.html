@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title></title>
+    <style>
+        body {
+            background-color: #ffffff;
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .login-box {
+            width: 420px;
+            background-color: transparent;
+            border: 2px solid rgba(255, 255, 255, 0.233);
+            border-radius: 10px;
+            color: #fff;
+            padding: 30px 40px;
+            box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        }
+        form {
+            display: grid;
+            gap: 8px;
+        }
+        h2 {
+            color: #ffeded;
+            text-align: center;
+        }
+
+        
+        .input-box {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+        .input-box input {
+            width: 100%;
+            padding: 10px 36px 10px 10px; /
+            border: 1px solid #fff;
+            outline: none;
+            box-sizing: border-box;
+        }
+        .input-box input:focus {
+            border-color: #ffffff;
+        }
+        .input-box i {
+            position: absolute;
+            right: 10px;
+            color: #ffffff;
+            font-size: 18px;
+            pointer-events: none;
+        }
+
+        .login-box form input[type="submit"] {
+            padding: 10px;
+            border-radius: 4px;
+            background-color: #ffffff;
+            color: #000000;
+            font-size: 16px;
+            border: 1px solid #ffffff;
+            cursor: pointer;
+        }
+        .login-box form input[type="submit"]:hover {
+            opacity: 0.9;
+        }
+        a {
+            font-size: 12px;
+            text-align: center;
+            text-decoration: none;
+            color: #eeeeee;
+            display: block;
+            margin-top: 8px;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>Login</h2>
+        <form>
+            <div class="input-box">
+                <input type="email" placeholder="E-mail" required>
+                <i class="bx bxs-user"></i>
+            </div>
+
+            <div class="input-box">
+                <input type="password" placeholder="Password" required>
+                <i class="bx bxs-lock-alt"></i>
+            </div>
+
+            <input type="submit" value="Login">
+        </form>
+        <a href="#">You are not registered?</a>
+    </div>
+</body>
+</html>
